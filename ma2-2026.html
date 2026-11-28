@@ -7,9 +7,15 @@
   <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="portfolio.css">
-  <style>
+ <style>
   @media (min-width: 501px) {
-    .grid-cell { flex-basis: calc((100% - 20px) / 2); }
+    .grid { max-width: 1000px; }
+    .grid-cell {
+      flex-basis: calc((100% - 20px) / 2);
+      min-height: 100px;
+      padding: 1rem;
+    }
+    .float-name { font-size: 70px !important; }
   }
 </style>
 </head>
