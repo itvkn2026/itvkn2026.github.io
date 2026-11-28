@@ -15,8 +15,8 @@
   @media (min-width: 501px) {
     .grid { max-width: 1300px; }
     .grid-cell {
-      flex-basis: calc((100% - 20px) / 2);
-      min-height: 100px;
+      flex-basis: 100%;
+      min-height: min(100px, 17dvh);
       padding: 1rem;
     }
     .float-name { font-size: 70px !important; }
@@ -35,8 +35,8 @@
     const students = [
       { name: "Elza Bērziņa",            url: "https://erzabelzina.github.io/" },
       { name: "Lāsma Fedotova",          url: "https://lasmafedotova.github.io/lasmafedotova" },
-      { name: "Patrīcija Luiza Broka",   url: "https://patricijaluizabroka.github.io/portfolio/" },
-      { name: "Sintija Kirsone",         url: "https://sintijakirsone.github.io/" }
+      { name: "Sintija Kirsone",         url: "https://sintijakirsone.github.io/" },
+       { name: "Patrīcija Luiza Broka",   url: "https://patricijaluizabroka.github.io/portfolio/" }
     ];
   </script>
   <script src="portfolio.js"></script>
