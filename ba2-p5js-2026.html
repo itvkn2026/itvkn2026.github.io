@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VKN BA2 p5.js 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="portfolio.css">
+  <style>
+    /* Krāsas pēc secības (nav atkarīgas no saitēm) */
+    .float-name:nth-of-type(1):hover { color: #ed225d; }
+    .float-name:nth-of-type(2):hover { color: #ed225d; }
+    .float-name:nth-of-type(3):hover { color: #ed225d; }
+    .float-name:nth-of-type(4):hover { color: #ed225d; }
+    @media (min-width: 501px) {
+      .grid { max-width: 1300px; }
+      .grid-cell {
+        flex-basis: 100%;
+        min-height: min(100px, 17dvh);
+        padding: 1rem;
+      }
+      .float-name { font-size: 70px !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="grid-container">
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <script>
+    // Aizvieto "#" ar studenta saiti, piem. "https://vards.github.io/"
+
+    const students = [
+      { name: "Līva Drauga",             url: "#" },
+      { name: "Keita Jirgensone",        url: "https://editor.p5js.org/keita.jirgensone/full/ol54sREUq" },
+      { name: "Māra Marija Avrameca",    url: "https://editor.p5js.org/mara.avrameca/full/xFdCHiVd0" },
+      { name: "Elizabete Ance Spožuma",  url: "https://editor.p5js.org/Elizabeteance23/full/6kI04A8um" }
+
+      
+    ];
+  </script>
+  <script src="portfolio.js"></script>
+
+</body>
+</html>
